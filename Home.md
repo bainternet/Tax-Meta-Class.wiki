@@ -1,1 +1,7 @@
-Welcome to the Tax-Meta-Class wiki!
+# Useful links
+
+## Documentation
+http://en.bainternet.info/2012/wordpress-taxonomies-extra-fields-the-easy-way
+
+## FAQ
+http://en.bainternet.info/2012/tax-meta-class-faq
